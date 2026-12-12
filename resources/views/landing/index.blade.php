@@ -25,7 +25,7 @@
                         </svg>
                     </div>
                     <ul tabindex="0"
-                        class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 border border-base-200 rounded-box w-40 gap-1">
+                        class="menu menu-sm dropdown-content mt-3 z-1 p-2 shadow bg-base-100 border border-base-200 rounded-box w-40 gap-1">
                         <li><a href="/login">Sign in</a></li>
                         <li><a href="/register" class="bg-primary text-primary-content font-medium">Sign up</a></li>
                     </ul>
