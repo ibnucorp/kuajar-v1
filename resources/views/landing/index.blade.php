@@ -10,8 +10,8 @@
 
             <!-- Desktop Auth Buttons -->
             <div class="navbar-end hidden sm:flex gap-2">
-                <a href="/login" class="btn btn-ghost btn-sm">Sign in</a>
-                <a href="/register" class="btn btn-primary btn-sm">Sign up</a>
+                <a href="{{ route('login') }}" class="btn btn-ghost btn-sm">Sign in</a>
+                <a href="{{ route('register') }}" class="btn btn-primary btn-sm">Sign up</a>
             </div>
 
             <!-- Mobile Dropdown -->
@@ -26,8 +26,8 @@
                     </div>
                     <ul tabindex="0"
                         class="menu menu-sm dropdown-content mt-3 z-1 p-2 shadow bg-base-100 border border-base-200 rounded-box w-40 gap-1">
-                        <li><a href="/login">Sign in</a></li>
-                        <li><a href="/register" class="bg-primary text-primary-content font-medium">Sign up</a></li>
+                        <li><a href="{{ route('login') }}">Sign in</a></li>
+                        <li><a href="{{ route('register') }}" class="bg-primary text-primary-content font-medium">Sign up</a></li>
                     </ul>
                 </div>
             </div>
@@ -43,8 +43,8 @@
                     Organize classes, share materials, track attendance, and manage assignments in one clean workspace.
                 </p>
                 <div class="flex flex-wrap justify-center gap-3">
-                    <a href="/register" class="btn btn-primary px-6">Get Started</a>
-                    <a href="/login" class="btn btn-outline px-6">Sign in</a>
+                    <a href="{{ route('register') }}" class="btn btn-primary px-6">Get Started</a>
+                    <a href="{{ route('login') }}" class="btn btn-outline px-6">Sign in</a>
                 </div>
 
                 <!-- Minimal Feature Highlights -->
@@ -72,6 +72,4 @@
         <footer class="border-t border-base-200 py-6 text-center text-sm text-base-content/60">
             &copy; 2026 ClassSpace. Built for learning.
         </footer>
-
-
 </x-layouts.app>

@@ -17,7 +17,10 @@
                     <span class="text-lg font-bold">Overview</span>
                 </div>
                 <div class="navbar-end gap-2">
-                    <button class="btn btn-primary btn-sm">+ New Item</button>
+                    <form method="POST" action="{{ route('logout') }}">
+                        @csrf
+                        <button class="btn btn-error btn-sm" type="submit">Logout</button>
+                    </form>
                 </div>
             </header>
 
